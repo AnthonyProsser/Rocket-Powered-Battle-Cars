@@ -1,8 +1,8 @@
 #Load.py
 
 from Graphics import *
-from Field import *
-from Classes import *
+from field import *
+from classes import *
 from random import *
 
 blue = Car(300, 400, "blue", 180,0)
